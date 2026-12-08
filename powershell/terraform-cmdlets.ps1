@@ -90,7 +90,7 @@ function Terraform-Plan {
     [Parameter(Mandatory)]
     [ValidateNotNullOrEmpty()]
     [string] $TerraformOutputFileName,
-
+    [AllowEmptyString()]
     [string] $TFVarFiles
   )
 
@@ -115,6 +115,7 @@ function Terraform-Plan {
 function Terraform-Apply {
   [CmdletBinding()]
   param (
+    [AllowEmptyString()]
     [string] $TFVarFiles
   )
 
